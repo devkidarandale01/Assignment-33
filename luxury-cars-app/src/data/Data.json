@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "BMW",
+    "model": "BMW i8",
+    "price": "₹2.62 Cr",
+    "image": "/images/bmw.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Audi",
+    "model": "Audi R8",
+    "price": "₹2.30 Cr",
+    "image": "/images/audi.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mercedes",
+    "model": "AMG GT",
+    "price": "₹2.45 Cr",
+    "image": "/images/benz.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Lamborghini",
+    "model": "Huracan",
+    "price": "₹3.22 Cr",
+    "image": "/images/lamborghini.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Ferrari",
+    "model": "Ferrari 488",
+    "price": "₹3.88 Cr",
+    "image": "/images/ferrari.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Porsche",
+    "model": "911 Turbo",
+    "price": "₹3.35 Cr",
+    "image": "/images/porsche.jpg"
+  }
+]
